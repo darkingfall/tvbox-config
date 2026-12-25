@@ -1,0 +1,8 @@
+{
+  "notice": "占位文件。运行 update-tvbox.ps1 后会被真实配置覆盖，请不要把这个空配置填到电视端。",
+  "sites": [],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": []
+}

@@ -8,3 +8,15 @@ update-tvbox.ps1
 setup-env.ps1
 一键更新.bat
 环境准备.bat
+查找可用源.ps1
+查找可用源.bat
+
+# 采集源清单：含源地址与可能的密钥，不推公开仓库
+sources.txt
+sources.txt.bak
+
+# 候选源池：含未采用的源地址，同样不公开
+candidates.txt
+
+# 开发笔记：归代码仓库 tvbox-config-code 管理，发布仓库不留副本
+开发记录.md
